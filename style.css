@@ -88,7 +88,7 @@ input {
   justify-content: center;
   background-color: #ffffff;
   border-bottom: solid 1px black;
-  z-index: 1;
+  z-index: 100;
 }
 
 .header__inner {
@@ -238,7 +238,7 @@ section .hint {
 .history img {
   max-width: 40%;
   float: left;
-  margin: 0 3rem 3rem 0;
+  margin: 0 5rem 3rem 0;
 }
 
 ol > li {
@@ -246,7 +246,6 @@ ol > li {
   margin-top: 2rem;
 }
 
-.about,
 .direction {
   display: flex;
   margin-top: 2rem;
@@ -267,12 +266,24 @@ ol > li {
   border-radius: 10px;
 }
 
+.about-grid {
+  display: grid;
+  margin-top: 2rem;
+  grid-template-areas:
+    "left right"
+    "left right"
+    "left right";
+  gap: 4rem;
+}
+
+.about__left {
+  grid-area: left;
+}
+
 .about-bank-facts {
   order: -1;
 }
 
-.about__left,
-.about__right,
 .direction__left,
 .direction__right,
 .author,
@@ -373,7 +384,8 @@ ol > li {
     inset 0 1px 0 rgba(255, 255, 255, 0.6);
 }
 
-.services h4 {
+.services h4,
+.staff-card h4 {
   font-size: 2.6rem;
 }
 
@@ -591,6 +603,65 @@ input[type="radio"] {
 .modal-button button:active::before {
   background-image: radial-gradient(ellipse, white, #240672);
   opacity: 1;
+}
+
+.staff-grid {
+  display: grid;
+  grid: [r] 1fr 1fr / repeat(3, [c] 1fr 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+  text-align: center;
+  grid-auto-flow: row;
+}
+
+.staff-card {
+  padding: 2rem 1rem;
+}
+
+.staff-card p {
+  text-indent: 0;
+}
+
+.staff-card h5 {
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+.staff-card__img {
+  max-height: 30rem;
+  max-width: 23rem;
+  height: auto;
+  width: auto;
+  margin-top: 2rem;
+  border-radius: 10px;
+}
+
+.staff-card--griphook {
+  grid-area: r 1 / c 1 / r 2 / c 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+.staff-card--bogrod {
+  grid-column: c 2 / span 2;
+}
+
+.staff-card--rakepick {
+  grid-column: c 3 / span 2;
+  grid-row: 1 / 2;
+}
+
+.staff-card--background {
+  grid-area: r 1 / c 1 / r 2 / c 2;
+  background-color: #b8941f;
+  border-radius: 10px;
+}
+
+.staff-card--banker {
+  order: 1;
 }
 
 .img-with-shadow {
