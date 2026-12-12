@@ -865,6 +865,15 @@ body:has(.modal:target) {
   margin: 1rem 0 1rem 0;
 }
 
+.storage__item {
+  margin-top: 4rem;
+}
+
+.storage__item h3 {
+  font-weight: 700;
+  color: #665500;
+}
+
 @keyframes spinInCircle {
   from {
     transform: rotate(0deg);
@@ -900,6 +909,7 @@ body:has(.modal:target) {
   }
   .modal {
     outline: none;
+    max-height: fit-content;
   }
   .form-group {
     margin-top: 1rem;
@@ -1034,6 +1044,9 @@ body:has(.modal:target) {
   .courses__magl {
     gap: 1rem;
   }
+  .about__right__item h3 {
+    font-size: 1.8rem;
+  }
   .direction {
     flex-direction: column;
     align-items: center;
@@ -1106,6 +1119,7 @@ body:has(.modal:target) {
   }
   .form-group input.input-string {
     font-size: 1.6rem;
+    height: 3.5rem;
   }
   .button-up {
     display: none;
