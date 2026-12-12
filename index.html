@@ -2,7 +2,7 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
     <title>Gringotts Wizarding Bank</title>
   </head>
@@ -20,9 +20,6 @@
           <a href="#course-money">Курсы валют</a>
           <a href="#direction">Контакты</a>
         </nav>
-        <div class="header__find">
-          <input type="text" placeholder="Поиск" />
-        </div>
       </div>
     </header>
 
@@ -108,10 +105,12 @@
         <h2>Основан в 1474 году. Ограблен лишь единожды (и то без денег)</h2>
         <div class="about-grid">
           <div class="about__left">
-            <img
-              src="./img/about/Gringott.png"
-              alt="Основатель банка Гринготт"
-            />
+            <div class="image-wrap">
+              <img
+                src="./img/about/Gringott.png"
+                alt="Основатель банка Гринготт"
+              />
+            </div>
             <p>
               Легендарный гоблин Гринготт вырезал первые своды Гринготтса в
               скале задолго до того, как магглы придумали свои банки. С тех пор
@@ -152,7 +151,7 @@
           <div class="about__right__item">
             <img
               src="./img/about/castle.png"
-              alt="Фамильнай замок"
+              alt="Фамильный замок"
               class="img-with-shadow"
             />
             <div>
@@ -248,7 +247,7 @@
 
       <section>
         <h2>Что мы принимаем на хранение</h2>
-        <table>
+        <table class="mobile-none">
           <tr class="title">
             <th>Предмет</th>
             <th>Принимаем?</th>
@@ -305,6 +304,53 @@
             <th>Министерство не узнает</th>
           </tr>
         </table>
+
+        <div class="storage">
+          <div class="storage__item">
+            <h3>Монеты (G, S, K)</h3>
+            <p>
+              Принимаем любые монеты, кроме фальшивых. Фальшивые — конфискуем, а
+              вас — в жабу.
+            </p>
+          </div>
+          <div class="storage__item">
+            <h3>Драгоценности</h3>
+            <p>
+              Обязательная оценка гоблином. Если гоблин скажет «блестит
+              подозрительно» — ждите эксперта.
+            </p>
+          </div>
+          <div class="storage__item">
+            <h3>Семейные реликвии</h3>
+            <p>
+              Только по родословной. Если ваша фамилия не в списке «Священных
+              28» — приносите справку от Министерства.
+            </p>
+          </div>
+          <div class="storage__item">
+            <h3>Проклятые артефакты</h3>
+            <p>
+              Принимаем с высокой осторожностью и только после снятия проклятия.
+              Снятие — за ваш счёт. Если проклятие снимет гоблин — за двойной
+              счёт.
+            </p>
+          </div>
+          <div class="storage__item">
+            <h3>Живые драконы</h3>
+            <p>
+              Не принимаем. У нас уже есть дракон. Ему не нужна компания. Он
+              интроверт.
+            </p>
+          </div>
+          <div class="storage__item">
+            <h3>Философский камень</h3>
+            <p>Категорически не принимаем. Никогда. Ни за что.</p>
+          </div>
+          <div class="storage__item">
+            <h3>Запретные книги</h3>
+            <p>Только в Запретном хранилище. Министерство не узнает</p>
+          </div>
+        </div>
         <p class="hint">
           * Если вы не уверены, можно ли хранить ваш предмет — спросите
           гоблина;<br />
@@ -326,14 +372,14 @@
             <span class="equal">=</span>
             <img src="./img/money/sickle.png" alt="Сикль" />
             <span>17 Сиклей</span>
-            <span>=</span>
+            <span class="equal">=</span>
             <img src="./img/money/knut.png" alt="Кнат" />
             <span>493 Кната</span>
           </div>
           <div class="courses__magl">
             <span class="small-text">Курс к магловскому фунту сегодня:</span>
             <img src="./img/money/galleon.png" alt="Галлеон" />
-            <span>=</span>
+            <span class="equal">=</span>
             <img src="./img/money/pound.png" alt="Фунт" />
             <span class="small-text">(По данным Министерства финансов)</span>
           </div>
@@ -508,9 +554,48 @@
           <div class="staff-card staff-card--background"></div>
         </div>
       </section>
+    </main>
 
-      <section id="form-modal" class="modal">
+    <footer id="footer">
+      <div class="base">
+        <div class="author">
+          <p>© 1474–2026 Gringotts Wizarding Bank Corporation</p>
+          <p>
+            Все права защищены древними рунами, проклятиями и личной неприязнью
+            гоблинов к должникам.
+          </p>
+        </div>
+        <div class="information">
+          <p>Правовая информация:</p>
+          <p>
+            Любые попытки взлома, магического проникновения или использования
+            заклинания «Алохомора» на дверях банка караются немедленным
+            превращением в жабу и пожизненным запретом на обслуживание. Гоблины
+            оставляют за собой право съесть вашу сову, если она слишком
+            навязчиво стучит в окно.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__links" id="footer__links">
+        <a href="#privacy-modal">Политика конфиденциальности</a>
+        <p>|</p>
+        <a href="#footer__links">Условия обслуживания</a>
+        <p>|</p>
+        <a href="#complain-modal">Подать жалобу</a>
+      </div>
+    </footer>
+
+    <a href="#" class="button-up">
+      <img src="./img/arrow.svg" alt="Вверх" />
+    </a>
+
+    <div id="form-modal" class="modal">
+      <div class="modal__title">
         <h2>Оставить заявку на хранилище</h2>
+        <a href="#footer" class="modal-close">х</a>
+      </div>
+      <div class="inner">
         <form>
           <div class="form-group">
             <label for="fullName"
@@ -519,7 +604,7 @@
             <input
               type="text"
               id="fullName"
-              placeholder="Например: Гарри Джеймс Поттер"
+              placeholder="Гарри Джеймс Поттер"
               required
               minlength="3"
               class="input-string"
@@ -532,7 +617,7 @@
             <input
               type="password"
               id="secretKey"
-              placeholder="Введите 7 символов (или руну)"
+              placeholder="Введите 7 символов"
               required
               class="input-string"
               minlength="7"
@@ -545,7 +630,7 @@
             <input
               type="number"
               id="vaultNumber"
-              placeholder="Например: 713"
+              placeholder="713"
               required
               min="1"
               max="999"
@@ -587,7 +672,7 @@
             <input
               type="email"
               id="owlAddress"
-              placeholder="Например: harry@potter.owl"
+              placeholder="harry@potter.owl"
               required
               pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
               class="input-string"
@@ -598,42 +683,8 @@
             <button type="submit">Отправить заявку</button>
           </div>
         </form>
-      </section>
-    </main>
-
-    <footer id="footer">
-      <div class="base">
-        <div class="author">
-          <p>© 1474–2026 Gringotts Wizarding Bank Corporation</p>
-          <p>
-            Все права защищены древними рунами, проклятиями и личной неприязнью
-            гоблинов к должникам.
-          </p>
-        </div>
-        <div class="information">
-          <p>Правовая информация:</p>
-          <p>
-            Любые попытки взлома, магического проникновения или использования
-            заклинания «Алохомора» на дверях банка караются немедленным
-            превращением в жабу и пожизненным запретом на обслуживание. Гоблины
-            оставляют за собой право съесть вашу сову, если она слишком
-            навязчиво стучит в окно.
-          </p>
-        </div>
       </div>
-
-      <div class="footer__links" id="footer__links">
-        <a href="#privacy-modal">Политика конфиденциальности</a>
-        <p>|</p>
-        <a href="#footer__links">Условия обслуживания</a>
-        <p>|</p>
-        <a href="#complain-modal">Подать жалобу</a>
-      </div>
-    </footer>
-
-    <a href="#" class="button-up">
-      <img src="./img/arrow.svg" alt="Вверх" />
-    </a>
+    </div>
 
     <div id="privacy-modal" class="privacy-modal">
       <div class="privacy-modal__title">
